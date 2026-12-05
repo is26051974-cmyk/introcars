@@ -308,5 +308,16 @@
     function acceptCookies() { localStorage.setItem('cookieConsent', 'accepted'); document.getElementById('cookie-banner').style.display = 'none'; }
     function rejectCookies() { localStorage.setItem('cookieConsent', 'rejected'); document.getElementById('cookie-banner').style.display = 'none'; }
   </script>
+  <!-- === FIX - ВИДЕН СПИСОК USŁUGI НА КОМПЕ === -->
+<style>
+.form select option{
+  color:#1a1a1a !important;
+  background:#ffffff !important;
+}
+.form select{
+  color-scheme:dark;
+}
+</style>
+<!-- === КОНЕЦ FIX === -->
 </body>
 </html>
